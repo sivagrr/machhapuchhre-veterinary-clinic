@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root { --deep: #1b5e20; --green: #4caf50; --pale: #e8f5e9; --paper: #ffffff; --ink: #122e19; --muted: #4d6252; --line: #cbdccc; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+.shell { width: min(100% - 64px, 1220px); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); background: white; }
+.header-layout { min-height: 106px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.wordmark { display: flex; align-items: center; gap: 16px; font-size: 22px; font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
+.wordmark small { display: block; margin-top: 5px; color: var(--deep); font-size: 11px; font-weight: 600; letter-spacing: .13em; }
+.clinic-mark { width: 70px; height: 55px; flex: none; color: var(--deep); }
+.site-nav { display: flex; align-items: center; gap: 42px; font-size: 14px; font-weight: 700; }
+.site-nav a:not(.login-link):hover, .text-link:hover, .note-layout a:hover { color: var(--deep); text-decoration: underline; text-underline-offset: 6px; }
+.login-link, .primary-link { display: inline-flex; justify-content: space-between; align-items: center; gap: 28px; background: var(--deep); color: white; padding: 14px 21px; border-radius: 4px; transition: background .2s; }
+.login-link:hover, .primary-link:hover { background: #104415; }
+.hero-section { background: linear-gradient(145deg, #f7fbf7, var(--pale)); }
+.hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: center; gap: clamp(42px, 7vw, 110px); padding-top: 96px; padding-bottom: 98px; }
+.eyebrow { margin: 0; color: var(--deep); font-size: 11px; font-weight: 800; letter-spacing: .17em; }
+h1, h2, h3, p { margin-top: 0; }
+.hero-copy h1 { max-width: 590px; margin: 25px 0 22px; font-size: clamp(50px, 5vw, 72px); line-height: 1.09; letter-spacing: -.055em; }
+.hero-copy h1 em { color: var(--deep); font-style: normal; }
+.hero-copy>p:not(.eyebrow) { max-width: 475px; color: var(--muted); font-size: 18px; line-height: 1.65; margin-bottom: 33px; }
+.primary-link { width: fit-content; font-size: 14px; font-weight: 700; padding: 17px 22px; }
+.hero-photo { margin: 0; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 622 / 350; object-fit: cover; border-radius: 8px; box-shadow: 15px 15px 0 #b8dfbb; }
+.hero-photo figcaption { margin-top: 28px; color: var(--muted); font-size: 11px; }
+.scope-section { padding-top: 102px; padding-bottom: 116px; }
+.scope-heading { display: grid; grid-template-columns: 230px 1fr; gap: 50px; align-items: start; margin-bottom: 55px; }
+.scope-heading .eyebrow { padding-top: 12px; }
+.scope-heading h2 { max-width: 740px; margin: 0; font-size: clamp(39px, 4vw, 57px); line-height: 1.13; letter-spacing: -.045em; }
+.scope-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.scope-item { padding: 35px 46px 35px 0; border-bottom: 1px solid var(--line); }
+.scope-item+.scope-item { padding-left: 46px; border-left: 1px solid var(--line); }
+.scope-number { color: var(--green); font-size: 13px; font-weight: 800; }
+.scope-item h3 { margin: 42px 0 14px; font-size: 29px; letter-spacing: -.035em; }
+.scope-item p { max-width: 430px; color: var(--muted); font-size: 15px; line-height: 1.75; margin: 0; }
+.site-note { background: var(--deep); color: white; }
+.note-layout { display: grid; grid-template-columns: 200px 1fr auto; align-items: start; gap: 45px; padding-top: 52px; padding-bottom: 55px; }
+.note-label { padding-top: 4px; font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.note-layout p { max-width: 620px; color: #dceadd; font-size: 15px; line-height: 1.7; margin: 0; }
+.note-layout a { white-space: nowrap; border-bottom: 1px solid currentColor; padding-bottom: 5px; font-size: 13px; font-weight: 700; }
+.site-footer { background: #f5faf5; border-top: 1px solid var(--line); }
+.footer-layout { display: flex; justify-content: space-between; gap: 30px; padding-top: 45px; padding-bottom: 45px; }
+.footer-layout strong { font-size: 17px; }.footer-layout p { margin: 10px 0 0; color: var(--muted); font-size: 13px; }.footer-layout nav { display: flex; gap: 30px; font-size: 13px; font-weight: 700; }
+.about-page, .login-page { min-height: 65vh; padding-top: 110px; padding-bottom: 130px; }
+.about-page h1, .login-page h1 { max-width: 950px; margin: 22px 0 66px; font-size: clamp(48px, 5vw, 70px); line-height: 1.12; letter-spacing: -.05em; }
+.about-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; border-top: 1px solid var(--line); padding-top: 35px; }
+.about-columns>p { max-width: 520px; font-size: 22px; line-height: 1.6; }.about-columns h2 { font-size: 18px; }.about-columns div p, .login-page>p:not(.eyebrow) { max-width: 550px; color: var(--muted); font-size: 16px; line-height: 1.75; }
+.text-link { display: inline-block; margin-top: 18px; border-bottom: 1px solid currentColor; padding-bottom: 5px; font-size: 14px; font-weight: 700; }
+@media (max-width: 800px) { .hero-layout { gap: 35px; }.hero-copy h1 { font-size: 50px; }.note-layout { grid-template-columns: 1fr; gap: 18px; }.scope-heading { grid-template-columns: 1fr; gap: 15px; } }
+@media (max-width: 650px) { .shell { width: min(100% - 40px, 1220px); }.header-layout { flex-wrap: wrap; padding: 18px 0; }.wordmark { font-size: 19px; }.clinic-mark { width: 52px; }.site-nav { width: 100%; gap: 24px; justify-content: space-between; }.hero-layout, .scope-grid, .about-columns { grid-template-columns: 1fr; }.hero-layout { padding-top: 70px; padding-bottom: 80px; }.hero-photo img { box-shadow: 9px 9px 0 #b8dfbb; }.scope-section { padding-top: 75px; padding-bottom: 85px; }.scope-item, .scope-item+.scope-item { border-left: 0; padding: 27px 0; }.scope-item h3 { margin-top: 27px; }.footer-layout { flex-direction: column; }.about-page, .login-page { padding-top: 75px; }.about-page h1, .login-page h1 { margin-bottom: 45px; } }
+@media (prefers-reduced-motion: reduce) { .login-link, .primary-link { transition: none; } }
