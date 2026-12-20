@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" role="img" aria-labelledby="title">
+<title id="title">Veterinary stethoscope</title>
+<path d="M52 28v47c0 47 31 75 68 75 33 0 57-22 57-54" fill="none" stroke="#27583e" stroke-width="18" stroke-linecap="round"/>
+<path d="M52 28v47c0 47 31 75 68 75 33 0 57-22 57-54" fill="none" stroke="#6d9b74" stroke-width="5" stroke-linecap="round"/>
+<path d="M37 22v15M67 22v15" stroke="#d9ded9" stroke-width="12" stroke-linecap="round"/>
+<circle cx="177" cy="85" r="28" fill="#9a9e9b"/><circle cx="177" cy="85" r="23" fill="#e7e7e1"/><circle cx="177" cy="85" r="15" fill="#b6bbb7"/>
+</svg>

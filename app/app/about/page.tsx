@@ -1,19 +1,16 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { clinic } from "@/config/clinic";
 
-export const metadata: Metadata = {
-  title: "About Us | Machhapuchhre Veterinary Clinic",
-};
+export const metadata: Metadata = { title: "About Us | Machhapuchhre Veterinary Clinic" };
 
 export default function AboutPage() {
-  return (
-    <main className="about-page shell">
-      <p className="eyebrow">ABOUT US</p>
-      <h1>A clinic website with room for every kind of companion.</h1>
-      <div className="about-columns">
-        <p>Machhapuchhre Veterinary Clinic is building a clearer online home for people caring for pets and livestock.</p>
-        <div><h2>What comes next</h2><p>Confirmed clinic details, team information, services, and account access will be added as they become ready. This preview is here to establish the design and structure first.</p><Link className="text-link" href="/">Back to home <span aria-hidden="true">↗</span></Link></div>
-      </div>
-    </main>
-  );
+  return <main className="about-modern">
+    <section className="about-modern-hero"><div className="shell about-modern-hero-layout"><div className="about-modern-hero-copy"><p className="section-overline">ABOUT MACHHAPUCHHRE</p><h1>Care begins with understanding.</h1><p>A space for pet owners and livestock keepers to find clear information, prepare their questions, and learn more about the clinic.</p><div className="about-modern-actions"><Link href="/services">Explore care topics </Link><Link href="/#plan-a-visit">Plan a visit</Link></div></div><div className="about-modern-hero-photo"><Image src="/kitten-and-puppy.webp" alt="Kitten and puppy sitting together" width={622} height={350} priority /></div></div></section>
+    <section className="shell about-modern-intro" aria-labelledby="about-purpose-heading"><div><p className="section-overline">OUR PURPOSE</p><h2 id="about-purpose-heading">A clearer first step for the people behind every animal.</h2></div><p>Machhapuchhre Veterinary Clinic is building an online home for people looking after pets and livestock. The aim is to make practical clinic information easy to find and help visitors arrive ready for a useful conversation.</p></section>
+    <section className="about-modern-values"><div className="shell"><div className="about-modern-section-heading"><p className="section-overline">WHAT THIS SITE IS FOR</p><h2>Useful from the first visit.</h2></div><div className="about-modern-value-grid"><article><span>01</span><h3>Find a starting point</h3><p>Browse care topics for companion animals and farm animals in one place.</p></article><article><span>02</span><h3>Prepare a clear note</h3><p>Record the animal, the concern, and a preferred time before contacting the clinic.</p></article><article><span>03</span><h3>See confirmed details</h3><p>Team, services, hours, and contact information will appear as the clinic verifies them.</p></article></div></div></section>
+    <section className="shell about-modern-care" aria-labelledby="about-care-heading"><div><p className="section-overline">PETS & LIVESTOCK</p><h2 id="about-care-heading">Care that starts with a good conversation.</h2><p>Every animal has its own routine. Knowing what changed, when it began, and what records you have can make it easier to explain a concern.</p><Link href="/pet-care">Pet care topics </Link><Link href="/livestock-care">Livestock topics </Link></div><div className="about-modern-care-note"><strong>Before a visit</strong><ol><li>Write down what you noticed.</li><li>Note when it started.</li><li>Bring previous records and medication names.</li></ol><p>If an animal needs urgent help, contact a local veterinarian directly. This website is not monitored for emergencies.</p></div></section>
+    <section className="about-modern-location" id="clinic-location" aria-labelledby="about-location-heading"><div className="shell about-modern-location-layout"><div className="about-location-details"><p className="section-overline">VISIT US</p><h2 id="about-location-heading">Find the clinic in Jarebar.</h2><div className="about-location-card"><span>ADDRESS</span><strong>{clinic.location}</strong><p>The map pin was shared by the clinic. Check directions before you travel.</p><a href={clinic.mapUrl} target="_blank" rel="noopener noreferrer">Get directions </a></div><div className="about-hours-card"><h3>Opening hours</h3><dl>{clinic.openingHours.map(({ day, hours }) => <div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}</dl><p>Hours may change on holidays. Please check before visiting.</p></div>{clinic.phone && <a className="about-location-phone" href={`tel:${clinic.phone}`}>Call {clinic.phone}</a>}</div>{clinic.mapEmbedUrl ? <iframe title="Machhapuchhre Veterinary Clinic location in Pokhara" src={clinic.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /> : <div className="about-map-pending" role="img" aria-label="Map unavailable until the clinic address is confirmed"><div className="map-grid-lines" aria-hidden="true" /><div className="map-pending-content"><span aria-hidden="true">⌖</span><strong>Map location pending</strong><p>A verified map will appear here when the clinic shares its exact address.</p></div></div>}</div></section>
+  </main>;
 }

@@ -9,7 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "nepali-date-converter": "^3.4.2",
     "next": "16.5.1",
+    "next-auth": "^5.0.0-beta.32",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d8efff"/><stop offset=".58" stop-color="#edf8ff"/><stop offset="1" stop-color="#f8fcf8"/></linearGradient>
+    <g id="cloud" fill="#fff" opacity=".72"><ellipse cx="0" cy="0" rx="60" ry="18"/><circle cx="-25" cy="-12" r="22"/><circle cx="10" cy="-19" r="27"/><circle cx="36" cy="-7" r="19"/></g>
+    <g id="paw" fill="#79a9bb"><path d="M0 27c-12 0-17-8-13-17 2-5 8-6 13-3 5-3 11-2 13 3 4 9-1 17-13 17Z"/><ellipse cx="-18" cy="0" rx="5" ry="7" transform="rotate(-20 -18 0)"/><ellipse cx="-6" cy="-9" rx="5" ry="7" transform="rotate(-8 -6 -9)"/><ellipse cx="7" cy="-9" rx="5" ry="7" transform="rotate(8 7 -9)"/><ellipse cx="19" cy="0" rx="5" ry="7" transform="rotate(20 19 0)"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v620H0z"/>
+  <use href="#cloud" x="145" y="110"/><use href="#cloud" x="555" y="73" transform="translate(555 73) scale(.72) translate(-555 -73)"/><use href="#cloud" x="990" y="136"/>
+  <use href="#cloud" x="390" y="330" transform="translate(390 330) scale(.55) translate(-390 -330)"/><use href="#cloud" x="1080" y="400" transform="translate(1080 400) scale(.62) translate(-1080 -400)"/>
+  <g opacity=".23"><use href="#paw" x="93" y="265" transform="rotate(-18 93 265)"/><use href="#paw" x="177" y="345" transform="rotate(13 177 345) scale(.75)"/><use href="#paw" x="1077" y="270" transform="rotate(16 1077 270)"/><use href="#paw" x="998" y="350" transform="rotate(-15 998 350) scale(.75)"/><use href="#paw" x="690" y="468" transform="scale(.55) translate(565 383)"/></g>
+  <path d="M0 565c195-48 280 33 461-8s327-10 470 3 194-32 269-12v72H0Z" fill="#e7f2e5" opacity=".62"/>
+</svg>
